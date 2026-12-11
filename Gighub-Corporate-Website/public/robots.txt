@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gighub-all.vercel.app/sitemap.xml
